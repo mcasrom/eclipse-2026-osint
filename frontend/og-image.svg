@@ -9,9 +9,9 @@
   <circle cx="250" cy="315" r="210" fill="#000"/>
   <circle cx="295" cy="265" r="125" fill="#ffd54f"/>
   <circle cx="295" cy="265" r="62" fill="#f5c542"/>
-  <text x="560" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="74" font-weight="700" fill="#ffd54f">Eclipse Solar Total</text>
-  <text x="560" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="48" font-weight="600" fill="#dbe4f0">12 de agosto de 2026 · España</text>
-  <text x="560" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#8aa0c0">Franja de totalidad · horarios por ciudad</text>
-  <text x="560" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#8aa0c0">previsión de nubosidad · seguridad</text>
+  <text x="560" y="240" font-family="DejaVu Sans, Arial, sans-serif" font-size="62" font-weight="700" fill="#ffd54f">Fenómenos celestes</text>
+  <text x="560" y="315" font-family="DejaVu Sans, Arial, sans-serif" font-size="44" font-weight="600" fill="#dbe4f0">en España</text>
+  <text x="560" y="395" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#8aa0c0">Eclipses solares · auroras boreales</text>
+  <text x="560" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#8aa0c0">perseidas · previsión de cielos por ciudad</text>
   <text x="560" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#5a6a80">eclipse.viajeinteligencia.com</text>
 </svg>

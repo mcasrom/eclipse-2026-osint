@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eclipse Solar Total 12 Ago 2026 en España · Dónde verlo y horarios</title>
-<meta name="description" content="Mapa de la franja de totalidad del eclipse solar del 12 de agosto de 2026 en España: horarios por ciudad, nubosidad y seguridad.">
+<title>Fenómenos celestes en España · eclipses, auroras y perseidas</title>
+<meta name="description" content="Eclipses solares, auroras boreales, perseidas y previsión de cielos por ciudad en España: mapas, horarios, duración y seguridad de observación.">
 <meta name="keywords" content="eclipse solar total 2026, eclipse 12 agosto 2026, eclipse España, franja de totalidad, donde ver el eclipse 2026, mapa eclipse, eclipse nubosidad, eclipse A Coruña, eclipse Valencia, eclipse 2027, Perseidas">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://eclipse.viajeinteligencia.com/">
@@ -12,13 +12,13 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Eclipse 2026">
+<meta name="apple-mobile-web-app-title" content="Cielos España">
 <link rel="manifest" href="/manifest.json">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
-<meta property="og:site_name" content="Eclipse 2026 OSINT">
-<meta property="og:title" content="Eclipse Solar Total · 12 Ago 2026 · España">
-<meta property="og:description" content="Mapa de la franja de totalidad del eclipse del 12-08-2026: horarios por ciudad, duración, previsión de nubosidad y seguridad.">
+<meta property="og:site_name" content="Fenómenos celestes · ViajeInteligencia">
+<meta property="og:title" content="Fenómenos celestes en España · eclipses, auroras y perseidas">
+<meta property="og:description" content="Eclipses solares (2026-2028), auroras boreales y perseidas en España: mapas de franja, horarios por ciudad, previsión de cielos y seguridad.">
 <meta property="og:url" content="https://eclipse.viajeinteligencia.com/">
 <meta property="og:image" content="https://eclipse.viajeinteligencia.com/og-image.png">
 <meta property="og:image:type" content="image/png">
@@ -27,8 +27,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@viajeinteligencia">
 <meta name="twitter:creator" content="@viajeinteligencia">
-<meta name="twitter:title" content="Eclipse Solar Total · 12 Ago 2026 · España">
-<meta name="twitter:description" content="Franja de totalidad, horarios por ciudad y previsión de nubosidad del eclipse del 12-08-2026 en España.">
+<meta name="twitter:title" content="Fenómenos celestes en España · eclipses, auroras y perseidas">
+<meta name="twitter:description" content="Eclipses solares (2026-2028), auroras boreales y perseidas en España: franja, horarios, previsión de cielos y seguridad.">
 <meta name="twitter:image" content="https://eclipse.viajeinteligencia.com/og-image.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23000'/><circle cx='50' cy='50' r='30' fill='%23ffd54f'/></svg>">
@@ -113,10 +113,10 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "name": "Eclipse 2026 OSINT",
+      "name": "Fenómenos celestes en España",
       "url": "https://eclipse.viajeinteligencia.com/",
       "inLanguage": "es",
-      "description": "Mapa de la franja de totalidad del eclipse solar del 12-08-2026 en España: horarios por ciudad, previsión de nubosidad y seguridad.",
+      "description": "Eclipses solares (2026-2028), auroras boreales, perseidas y previsión de cielos por ciudad en España: mapas, horarios y seguridad.",
       "publisher": { "@type": "Organization", "name": "Viaje con Inteligencia", "url": "https://viajeinteligencia.com", "sameAs": ["https://github.com/mcasrom/eclipse-2026-osint"] }
     },
     {
@@ -148,8 +148,8 @@
 <header>
   <div class="header-row">
     <div>
-      <h1 data-i18n="brand_title">🌑 Eclipse Solar Total · 12 de agosto de 2026 · España</h1>
-      <div class="sub" data-i18n="brand_sub">Primer eclipse total visible desde la península en más de un siglo · Franja de totalidad sobre España y Baleares</div>
+      <h1 data-i18n="brand_title">🌑 Fenómenos celestes en España · eclipses, auroras y perseidas</h1>
+      <div class="sub" data-i18n="brand_sub">Eclipses solares hasta 2028, auroras boreales y lluvias de estrellas · mapas, horarios, previsión de cielos y seguridad</div>
     </div>
     <div class="btns">
       <button class="btn ghost" id="langBtn" style="padding:7px 12px;">EN</button>
@@ -419,8 +419,8 @@ let cities = [], bandLayer = null, markers = {}, fcData = null, parcLayer = null
 let currentYear = '2026';
 var I18N = {
   es: {
-    brand_title: '🌑 Eclipse Solar Total · 12 de agosto de 2026 · España',
-    brand_sub: 'Primer eclipse total visible desde la península en más de un siglo · Franja de totalidad sobre España y Baleares',
+    brand_title: '🌑 Fenómenos celestes en España · eclipses, auroras y perseidas',
+    brand_sub: 'Eclipses solares hasta 2028, auroras boreales y lluvias de estrellas · mapas, horarios, previsión de cielos y seguridad',
     tab_eclipse: '🌑 Eclipse 2026', tab_perseidas: '☄️ Perseidas', tab_2027: '🌒 Eclipse 2027', tab_2028: '🌞 Anular 2028',
     tab_auroras: '🌌 Auroras', tab_calendario: '📅 Calendario', tab_celeste: '🔭 Observación celeste', tab_guias: '📖 Guías',
     btn_ayuda: '❓ Ayuda', btn_instalar: '⬇️ Instalar', btn_explorar: 'Explorar el mapa →',
@@ -456,8 +456,8 @@ var I18N = {
     sec_alertas: '🔔 Alertas', al_note: '📣 Avisos de próximos eventos, nubosidad y auroras en Telegram.', btn_tg: '📣 Únete al canal de Telegram'
   },
   en: {
-    brand_title: '🌑 Total Solar Eclipse · August 12, 2026 · Spain',
-    brand_sub: 'First total eclipse visible from the Iberian peninsula in over a century · Totality band over Spain and the Balearics',
+    brand_title: '🌑 Celestial events in Spain · eclipses, auroras and Perseids',
+    brand_sub: 'Solar eclipses through 2028, aurora borealis and meteor showers · maps, times, sky forecast and viewing safety',
     tab_eclipse: '🌑 Eclipse 2026', tab_perseidas: '☄️ Perseids', tab_2027: '🌒 Eclipse 2027', tab_2028: '🌞 Annular 2028',
     tab_auroras: '🌌 Auroras', tab_calendario: '📅 Calendar', tab_celeste: '🔭 Celestial observation', tab_guias: '📖 Guides',
     btn_ayuda: '❓ Help', btn_instalar: '⬇️ Install', btn_explorar: 'Explore the map →',
@@ -1500,7 +1500,7 @@ function initPerseidasMap(){
 function shareText(){
   var ev = getNextEvent();
   if (ev) return '🌑 ' + ev.name + ' (' + ev.date + ') — mapa, horarios y nubosidad. ' + location.origin;
-  return '🌑 Eclipse 2026 OSINT — qué pasa hoy en el cielo: mapa, horarios y nubosidad. ' + location.origin;
+  return '🌑 Fenómenos celestes en España — eclipses, auroras y perseidas: mapas, horarios y nubosidad. ' + location.origin;
 }
 function shareSite(){
   var text = shareText();
