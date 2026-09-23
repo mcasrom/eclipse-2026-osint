@@ -3,7 +3,7 @@
 Solo dinámica la previsión de nubosidad (cacheada con TTL de horas).
 Todo lo demás (HTML, JSON de ciudades, franja) lo sirve Nginx directamente.
 """
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from src import aurora
@@ -57,4 +57,7 @@ async def api_aurora():
 
 @app.get("/api/forecast")
 async def api_forecast(year: str = "2026"):
+    year = (year or "").strip() or "2026"
+    if not (len(year) == 4 and year.isdigit()):
+        raise HTTPException(status_code=400, detail="year inválido (p.ej. 2026)")
     return await forecast.get_forecast(year=year)
