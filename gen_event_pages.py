@@ -44,7 +44,8 @@ def page_html(ev):
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "image": "https://eclipse.viajeinteligencia.com/og-image.png",
         "location": {"@type": "Place", "name": visible, "address": {"@type": "PostalAddress", "addressCountry": "ES"}},
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": f"{SITE}/{slug}.html"},
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "validFrom": f"{ev['date']}T00:00:00+01:00", "url": f"{SITE}/{slug}.html"},
+        "performer": {"@type": "Person", "name": "El Sol y la Luna"},
         "description": nota,
         "organizer": {"@type": "Organization", "name": "Viaje Inteligencia", "url": "https://www.viajeinteligencia.com/"},
     }
